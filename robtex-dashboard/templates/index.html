@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Arduino Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>Arduino Live Dashboard</h1>
+
+<div class="container">
+    <div class="card"><h2>Temperature</h2><p id="temp">--</p></div>
+    <div class="card"><h2>Humidity</h2><p id="hum">--</p></div>
+    <div class="card"><h2>MQ7 Gas</h2><p id="gas">--</p></div>
+</div>
+
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
